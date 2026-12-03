@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light">
+    <meta name="supported-color-schemes" content="light">
+    <title>Tu código de acceso - Halloween</title>
+</head>
+
+<body style="margin:0; padding:0; background-color:#171322; color:#ffffff; font-family:Arial, Helvetica, sans-serif;">
+
+    <div style="display:none; max-height:0; overflow:hidden; opacity:0;">
+        ¡Una sorpresa espeluznante! Tu código OTP es válido durante 10 minutos.
+    </div>
+
+    <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" style="background-color:#171322;">
+        <tr>
+            <td align="center" style="padding:35px 15px;">
+
+                <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0"
+                    style="max-width:520px; background-color:#241d32; border:1px solid #49345f; border-radius:20px; overflow:hidden;">
+
+                    <!-- Encabezado -->
+                    <tr>
+                        <td align="center" style="padding:18px 20px; background-color:#ff7518; border-bottom:4px solid #a855f7;">
+                            <p style="margin:0; color:#ffffff; font-size:12px; font-weight:bold; letter-spacing:3px; text-transform:uppercase;">
+                                🎃 Noche de Halloween 🎃
+                            </p>
+                        </td>
+                    </tr>
+
+                    {{#if imageUrl}}
+                    <tr>
+                        <td align="center" style="padding:25px 20px 5px; background-color:#241d32;">
+                            <img
+                                src="{{imageUrl}}"
+                                width="190"
+                                alt="Animación de Halloween"
+                                style="display:block; width:190px; max-width:100%; height:auto; border:0; border-radius:14px;"
+                            >
+                        </td>
+                    </tr>
+                    {{/if}}
+
+                    <!-- Título -->
+                    <tr>
+                        <td align="center" style="padding:20px 30px 8px;">
+                            <p style="margin:0 0 10px; color:#ff9b42; font-size:11px; font-weight:bold; letter-spacing:2px; text-transform:uppercase;">
+                                Acceso protegido
+                            </p>
+
+                            <h1 style="margin:0; color:#ffffff; font-size:27px; line-height:1.3;">
+                                ¡Tu código ha aparecido!
+                            </h1>
+                        </td>
+                    </tr>
+
+                    <!-- Descripción -->
+                    <tr>
+                        <td align="center" style="padding:10px 35px 22px;">
+                            <p style="margin:0; color:#d2c9df; font-size:15px; line-height:1.7;">
+                                Usa este código para iniciar sesión. Pero cuidado...
+                                desaparecerá en
+                                <strong style="color:#ff9b42;">10 minutos</strong>.
+                            </p>
+                        </td>
+                    </tr>
+
+                    <!-- Código OTP -->
+                    <tr>
+                        <td align="center" style="padding:0 20px 25px;">
+                            <table role="presentation" cellspacing="0" cellpadding="0" border="0"
+                                style="background-color:#171322; border:2px dashed #ff7518; border-radius:15px;">
+                                <tr>
+                                    <td align="center" style="padding:20px 28px; color:#ff9b42; font-size:32px; line-height:1; font-weight:bold; letter-spacing:8px;">
+                                        {{otpCode}}
+                                    </td>
+                                </tr>
+                            </table>
+
+                            <p style="margin:12px 0 0; color:#b99ad9; font-size:11px; font-weight:bold; letter-spacing:2px; text-transform:uppercase;">
+                                🔮 Tu llave de acceso 🔮
+                            </p>
+                        </td>
+                    </tr>
+
+                    <!-- Advertencia -->
+                    <tr>
+                        <td style="padding:0 25px 28px;">
+                            <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0"
+                                style="background-color:#30263e; border-left:4px solid #ff7518; border-radius:8px;">
+                                <tr>
+                                    <td style="padding:15px 16px;">
+                                        <p style="margin:0 0 8px; color:#ffad66; font-size:13px; line-height:1.6;">
+                                            <strong>⚠️ Advertencia:</strong> no compartas este código con nadie.
+                                        </p>
+
+                                        <p style="margin:0; color:#d2c9df; font-size:12px; line-height:1.6;">
+                                            Si no solicitaste este código, ignora este mensaje. Tu cuenta seguirá protegida.
+                                        </p>
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+
+                    <!-- Pie -->
+                    <tr>
+                        <td align="center" style="padding:15px 20px; background-color:#171322; border-top:1px solid #49345f;">
+                            <p style="margin:0; color:#a99ab9; font-size:11px; line-height:1.6;">
+                                🎃 Mensaje automático. No respondas a este correo.
+                            </p>
+                            <p style="margin:5px 0 0; color:#766984; font-size:10px;">
+                                Que tengas una noche segura y espeluznante.
+                            </p>
+                        </td>
+                    </tr>
+
+                </table>
+
+            </td>
+        </tr>
+    </table>
+</body>
+</html>
